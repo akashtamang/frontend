@@ -1,0 +1,25 @@
+
+
+problem 1 : How to decrease the repetetion of code ? 
+--> repeted code haru bhane ko jastai pageharu ma hamile nav bar ra footer jun every page ma hunchha jasko lagi hamile react ma sabai page ma tyo code lekhdainau. Jaslai hamile src vitra Component vitra banauchhau jastai nave bar, footer, card, button aaru jpani
+
+-> Note :- Component haru ko nam jahile pani capatil letter bata start hunchha aani export sadai garnu parchha
+
+
+Button haru ma farak farak page aanusar tyesko nam rakhna ko lagi react ma prps use garinchha jaha page ma button bata propes ( <button title= "register" /> ) yesto hunchha ra pachhi button components ko button page ma bhane tyo props lai function ma as a paramiter linchhau
+
+const Button = (passedValu) => {
+
+    return(
+        <button classname= " css here" > {yesma paramiter ko value or propes ko value lekhne jastai passedValu.title}
+    )
+}
+
+passedValu or props prayog garinchha
+
+
+
+
+
+==> hooks in react
+
